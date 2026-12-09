@@ -1,0 +1,10 @@
+{
+  "compilerOptions": {
+    "moduleDetection": "force",
+    "checkJs": false
+  },
+  "exclude": [
+    "client/node_modules",
+    ".history"
+  ]
+}
